@@ -1,0 +1,52 @@
+# ════════════════════════════════════════════════════════════════
+#  BIOKO HEALTH — Nodo Provincial BIOKO (Bioko Norte + Bioko Sur)
+#  Sede: Malabo
+#  Cubre: Hospital General, Hospital Regional, centros de salud,
+#         puestos de salud de toda la isla de Bioko
+# ════════════════════════════════════════════════════════════════
+FLASK_ENV=provincial_node
+SECRET_KEY=GENERAR-python3-c-import-secrets-print-secrets.token_hex-32
+
+# Base de datos local del nodo provincial
+DATABASE_URL=mysql+pymysql://bioko_user:PASSWORD_BIOKO@localhost/bioko_health
+
+# Identidad
+FACILITY_CODE=NODO-BIOKO
+FACILITY_NAME=Nodo Provincial Bioko — Malabo
+FACILITY_TYPE=nodo_provincial
+FACILITY_MODE=provincial_node
+PROVINCIA_CODIGO=BN-BS
+
+# Red — IP de este servidor en la intranet provincial de Bioko
+LAN_HOST=0.0.0.0
+LAN_PORT=5000
+LAN_URL=http://10.10.0.1:5000
+
+# Intranet provincial
+# Las instalaciones (hospitales, clinicas) se conectan aqui
+INTRANET_MODE=true
+INTRANET_PULL_INTERVAL=60
+
+# Internet — solo para:
+#  1. Solicitudes de expediente de otra provincia
+#  2. Transferencias inter-provinciales
+#  3. Sync estadistico semanal con el Ministerio
+SYNC_ENABLED=true
+CENTRAL_SERVER_URL=https://central.biokohealth.gq
+SYNC_API_TOKEN=TOKEN-COMPARTIDO-TODA-LA-RED
+SYNC_HOUR=4
+SYNC_MINUTE=0
+
+# URLs de los otros nodos provinciales (internet)
+NODO_LITORAL_URL=https://nodo-litoral.biokohealth.gq
+NODO_CENTROSUR_URL=https://nodo-centrosur.biokohealth.gq
+NODO_KIENTEM_URL=https://nodo-kientem.biokohealth.gq
+NODO_WELENZAS_URL=https://nodo-welenzas.biokohealth.gq
+NODO_ANNOBON_URL=https://nodo-annobon.biokohealth.gq
+
+# Expedientes de otras provincias — dias de cache local
+CACHE_EXPEDIENTE_DIAS=30
+
+DB_POOL_SIZE=40
+DB_POOL_OVERFLOW=60
+OUTBREAK_THRESHOLD=5

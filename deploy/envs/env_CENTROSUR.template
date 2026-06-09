@@ -1,0 +1,38 @@
+# ════════════════════════════════════════════════════════════════
+#  BIOKO HEALTH — Nodo Provincial Centro Sur
+#  Sede: Evinayong
+# ════════════════════════════════════════════════════════════════
+FLASK_ENV=provincial_node
+SECRET_KEY=GENERAR-python3-c-import-secrets-print-secrets.token_hex-32
+DATABASE_URL=mysql+pymysql://bioko_user:PASSWORD_CENTROSUR@localhost/bioko_health
+
+FACILITY_CODE=NODO-CENTROSUR
+FACILITY_NAME=Nodo Provincial Centro Sur — Evinayong
+FACILITY_TYPE=nodo_provincial
+FACILITY_MODE=provincial_node
+PROVINCIA_CODIGO=CS
+
+LAN_HOST=0.0.0.0
+LAN_PORT=5000
+LAN_URL=http://10.10.2.1:5000
+
+INTRANET_MODE=true
+INTRANET_PULL_INTERVAL=60
+
+SYNC_ENABLED=true
+CENTRAL_SERVER_URL=https://central.biokohealth.gq
+SYNC_API_TOKEN=TOKEN-COMPARTIDO-TODA-LA-RED
+SYNC_HOUR=4
+SYNC_MINUTE=0
+
+NODO_BIOKO_URL=https://nodo-bioko.biokohealth.gq
+NODO_LITORAL_URL=https://nodo-litoral.biokohealth.gq
+NODO_CENTROSUR_URL=https://nodo-centrosur.biokohealth.gq
+NODO_KIENTEM_URL=https://nodo-kientem.biokohealth.gq
+NODO_WELENZAS_URL=https://nodo-welenzas.biokohealth.gq
+NODO_ANNOBON_URL=https://nodo-annobon.biokohealth.gq
+
+CACHE_EXPEDIENTE_DIAS=30
+DB_POOL_SIZE=40
+DB_POOL_OVERFLOW=60
+OUTBREAK_THRESHOLD=5
